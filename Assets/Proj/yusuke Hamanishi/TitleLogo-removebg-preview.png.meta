@@ -1,0 +1,1040 @@
+fileFormatVersion: 2
+guid: af7a7b292b6b4df429a6fab1803bef43
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4427975020065702071
+    second: TitleLogo-removebg-preview_0
+  - first:
+      213: -8685436907333523820
+    second: TitleLogo-removebg-preview_1
+  - first:
+      213: 550118854135579834
+    second: TitleLogo-removebg-preview_2
+  - first:
+      213: 7454083151449214171
+    second: TitleLogo-removebg-preview_3
+  - first:
+      213: -4012155169238141045
+    second: TitleLogo-removebg-preview_4
+  - first:
+      213: -5305227872830235265
+    second: TitleLogo-removebg-preview_5
+  - first:
+      213: -3954138292318262100
+    second: TitleLogo-removebg-preview_6
+  - first:
+      213: 393750367948036764
+    second: TitleLogo-removebg-preview_7
+  - first:
+      213: 4530677640357695022
+    second: TitleLogo-removebg-preview_8
+  - first:
+      213: 8313169416021135440
+    second: TitleLogo-removebg-preview_9
+  - first:
+      213: 8117053448869468360
+    second: TitleLogo-removebg-preview_10
+  - first:
+      213: -8929753533886236192
+    second: TitleLogo-removebg-preview_11
+  - first:
+      213: 2894242807353053780
+    second: TitleLogo-removebg-preview_12
+  - first:
+      213: 5436475114970784025
+    second: TitleLogo-removebg-preview_13
+  - first:
+      213: 2543788458406847248
+    second: TitleLogo-removebg-preview_14
+  - first:
+      213: 5092162608920441365
+    second: TitleLogo-removebg-preview_15
+  - first:
+      213: -6953763485085825749
+    second: TitleLogo-removebg-preview_16
+  - first:
+      213: 3622006706624705940
+    second: TitleLogo-removebg-preview_17
+  - first:
+      213: 1480424246268090723
+    second: TitleLogo-removebg-preview_18
+  - first:
+      213: -4323398934305277368
+    second: TitleLogo-removebg-preview_19
+  - first:
+      213: 8867630111589866956
+    second: TitleLogo-removebg-preview_20
+  - first:
+      213: -7231282472293447051
+    second: TitleLogo-removebg-preview_21
+  - first:
+      213: 4687356437861514688
+    second: TitleLogo-removebg-preview_22
+  - first:
+      213: -2570450050934676278
+    second: TitleLogo-removebg-preview_23
+  - first:
+      213: 7391601753578326790
+    second: TitleLogo-removebg-preview_24
+  - first:
+      213: 516346680903051894
+    second: TitleLogo-removebg-preview_25
+  - first:
+      213: -3030028579981691733
+    second: TitleLogo-removebg-preview_26
+  - first:
+      213: 4497376891993088113
+    second: TitleLogo-removebg-preview_27
+  - first:
+      213: -7646199836680737119
+    second: TitleLogo-removebg-preview_28
+  - first:
+      213: -956977100497492486
+    second: TitleLogo-removebg-preview_29
+  - first:
+      213: -7272505171633195942
+    second: TitleLogo-removebg-preview_30
+  - first:
+      213: -4104015946990587066
+    second: TitleLogo-removebg-preview_31
+  - first:
+      213: 2862569968672857618
+    second: TitleLogo-removebg-preview_32
+  - first:
+      213: 8175163456875791256
+    second: TitleLogo-removebg-preview_33
+  - first:
+      213: -1257025583175537007
+    second: TitleLogo-removebg-preview_34
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: TitleLogo-removebg-preview_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 707
+        height: 353
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94f3eaefd2cac82c0800000000000000
+      internalID: -4427975020065702071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TitleLogo-removebg-preview_1
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 187
+        width: 563
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49661537621277780800000000000000
+      internalID: -8685436907333523820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TitleLogo-removebg-preview_2
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 229
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab40ff4ee2a62a700800000000000000
+      internalID: 550118854135579834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TitleLogo-removebg-preview_3
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 229
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdcca500229327760800000000000000
+      internalID: 7454083151449214171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TitleLogo-removebg-preview_4
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 229
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8730d18126f158c0800000000000000
+      internalID: -4012155169238141045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TitleLogo-removebg-preview_5
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 229
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7dd373ab5b0066b0800000000000000
+      internalID: -5305227872830235265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TitleLogo-removebg-preview_6
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 229
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caca99d4c241029c0800000000000000
+      internalID: -3954138292318262100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TitleLogo-removebg-preview_7
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 229
+        width: 52
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9ad8bb9fd1e67500800000000000000
+      internalID: 393750367948036764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TitleLogo-removebg-preview_8
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 229
+        width: 46
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2e43513f4330ee30800000000000000
+      internalID: 4530677640357695022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TitleLogo-removebg-preview_9
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 229
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 050d49fe98f4e5370800000000000000
+      internalID: 8313169416021135440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TitleLogo-removebg-preview_10
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 229
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c859b21b1195a070800000000000000
+      internalID: 8117053448869468360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TitleLogo-removebg-preview_11
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 229
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e9fbe80974231480800000000000000
+      internalID: -8929753533886236192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TitleLogo-removebg-preview_12
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 229
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 452120abf7a6a2820800000000000000
+      internalID: 2894242807353053780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TitleLogo-removebg-preview_13
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 230
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 911a51a305d327b40800000000000000
+      internalID: 5436475114970784025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TitleLogo-removebg-preview_14
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 153
+        width: 43
+        height: 58
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0132417102a5d4320800000000000000
+      internalID: 2543788458406847248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TitleLogo-removebg-preview_15
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 153
+        width: 41
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 512ba33d9eefaa640800000000000000
+      internalID: 5092162608920441365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TitleLogo-removebg-preview_16
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 153
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b258063f3f44f7f90800000000000000
+      internalID: -6953763485085825749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TitleLogo-removebg-preview_17
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 153
+        width: 41
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 495b272d8e3f34230800000000000000
+      internalID: 3622006706624705940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TitleLogo-removebg-preview_18
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 153
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3695fa322068b8410800000000000000
+      internalID: 1480424246268090723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TitleLogo-removebg-preview_19
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 153
+        width: 52
+        height: 58
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84a7e6a53933004c0800000000000000
+      internalID: -4323398934305277368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TitleLogo-removebg-preview_20
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 140
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccd1fd09a96201b70800000000000000
+      internalID: 8867630111589866956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TitleLogo-removebg-preview_21
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 140
+        width: 41
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57ac07887e255ab90800000000000000
+      internalID: -7231282472293447051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TitleLogo-removebg-preview_22
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 153
+        width: 41
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cd306678d5dc0140800000000000000
+      internalID: 4687356437861514688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TitleLogo-removebg-preview_23
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 177
+        width: 77
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac467292c4de35cd0800000000000000
+      internalID: -2570450050934676278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TitleLogo-removebg-preview_24
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 188
+        width: 28
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60bc03be1ae349660800000000000000
+      internalID: 7391601753578326790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TitleLogo-removebg-preview_25
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 177
+        width: 38
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67aad20129e6a2700800000000000000
+      internalID: 516346680903051894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TitleLogo-removebg-preview_26
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 178
+        width: 13
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba4f8ee6f0d23f5d0800000000000000
+      internalID: -3030028579981691733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TitleLogo-removebg-preview_27
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 123
+        width: 636
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1706c448474e96e30800000000000000
+      internalID: 4497376891993088113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TitleLogo-removebg-preview_28
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 123
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aeaef482cd33e590800000000000000
+      internalID: -7646199836680737119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TitleLogo-removebg-preview_29
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 122
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af5e9aab56228b2f0800000000000000
+      internalID: -956977100497492486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TitleLogo-removebg-preview_30
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 122
+        width: 47
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a54bc99e31fd21b90800000000000000
+      internalID: -7272505171633195942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TitleLogo-removebg-preview_31
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 122
+        width: 25
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 643761f7d3b9b07c0800000000000000
+      internalID: -4104015946990587066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TitleLogo-removebg-preview_32
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 123
+        width: 27
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21e527f4834e9b720800000000000000
+      internalID: 2862569968672857618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TitleLogo-removebg-preview_33
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 123
+        width: 16
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89306d3a9d3047170800000000000000
+      internalID: 8175163456875791256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TitleLogo-removebg-preview_34
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 79
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19e6e3164e52e8ee0800000000000000
+      internalID: -1257025583175537007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 88b327a9e404a134eb97b0c1625a5466
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      TitleLogo-removebg-preview_0: -4427975020065702071
+      TitleLogo-removebg-preview_1: -8685436907333523820
+      TitleLogo-removebg-preview_10: 8117053448869468360
+      TitleLogo-removebg-preview_11: -8929753533886236192
+      TitleLogo-removebg-preview_12: 2894242807353053780
+      TitleLogo-removebg-preview_13: 5436475114970784025
+      TitleLogo-removebg-preview_14: 2543788458406847248
+      TitleLogo-removebg-preview_15: 5092162608920441365
+      TitleLogo-removebg-preview_16: -6953763485085825749
+      TitleLogo-removebg-preview_17: 3622006706624705940
+      TitleLogo-removebg-preview_18: 1480424246268090723
+      TitleLogo-removebg-preview_19: -4323398934305277368
+      TitleLogo-removebg-preview_2: 550118854135579834
+      TitleLogo-removebg-preview_20: 8867630111589866956
+      TitleLogo-removebg-preview_21: -7231282472293447051
+      TitleLogo-removebg-preview_22: 4687356437861514688
+      TitleLogo-removebg-preview_23: -2570450050934676278
+      TitleLogo-removebg-preview_24: 7391601753578326790
+      TitleLogo-removebg-preview_25: 516346680903051894
+      TitleLogo-removebg-preview_26: -3030028579981691733
+      TitleLogo-removebg-preview_27: 4497376891993088113
+      TitleLogo-removebg-preview_28: -7646199836680737119
+      TitleLogo-removebg-preview_29: -956977100497492486
+      TitleLogo-removebg-preview_3: 7454083151449214171
+      TitleLogo-removebg-preview_30: -7272505171633195942
+      TitleLogo-removebg-preview_31: -4104015946990587066
+      TitleLogo-removebg-preview_32: 2862569968672857618
+      TitleLogo-removebg-preview_33: 8175163456875791256
+      TitleLogo-removebg-preview_34: -1257025583175537007
+      TitleLogo-removebg-preview_4: -4012155169238141045
+      TitleLogo-removebg-preview_5: -5305227872830235265
+      TitleLogo-removebg-preview_6: -3954138292318262100
+      TitleLogo-removebg-preview_7: 393750367948036764
+      TitleLogo-removebg-preview_8: 4530677640357695022
+      TitleLogo-removebg-preview_9: 8313169416021135440
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
